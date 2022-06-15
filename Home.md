@@ -1,6 +1,8 @@
 Welcome to the OT234-python wiki!
 
 Aqui pondremos el cronograma y demás contenidos que vayamos generando en la aceleración.
+![image](https://user-images.githubusercontent.com/2921066/173904744-15143703-37bf-4236-abf0-0c288965c594.png)
+
 
 ### Primer reunion de presentación del 14/06/2022
 [video](https://vimeo.com/720753681/13bee0f9e6)
