@@ -4,4 +4,5 @@ https://www.astronomer.io/guides/airflow-sql-tutorial/
 [https://academy.alkemy.org/curso/python/contenidos/clase-1-introduccion-a-flujos-de-trabajo](https://academy.alkemy.org/curso/python/contenidos/clase-1-introduccion-a-flujos-de-trabajo)
 # Otros cursos en Youtube
 [https://youtu.be/yejn5WBwxI0](https://youtu.be/yejn5WBwxI0)
+
 [https://youtu.be/HGTA10akCW8](https://youtu.be/HGTA10akCW8)
