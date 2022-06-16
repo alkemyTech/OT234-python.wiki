@@ -10,7 +10,7 @@
 
 ## Estructura de Archivos<a name="id1">
 
-Se utilizará la estructura de archivos recomendada por el sitio [ASTRONOMER](URL "https://www.astronomer.io/guides/airflow-sql-tutorial"), siendo la estructura como se muestra a continuación:
+Se utilizará la estructura de archivos recomendada por el sitio [ASTRONOMER](https://www.astronomer.io/guides/airflow-sql-tutorial), siendo la estructura como se muestra a continuación:
 
 ```
 OT234-PYTHON/
@@ -58,7 +58,7 @@ Se propone el uso de la siguiente estructura para los nombres de los archivos .s
 
 ### Ejemplo<a name="id4">
 
-Para el caso de la Issue [OT234-12](URL "https://alkemy-labs.atlassian.net/browse/OT234-12") con la siguiente descripcion:
+Para el caso de la Issue [OT234-12](https://alkemy-labs.atlassian.net/browse/OT234-12) con la siguiente descripción:
 
 >        COMO: Analista de datos
 >        QUIERO: Escribir el código de dos consultas SQL, una para cada universidad.
