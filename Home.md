@@ -8,4 +8,7 @@ Aqui pondremos el cronograma y demás contenidos que vayamos generando en la ace
 [video](https://vimeo.com/720753681/13bee0f9e6)
 
 ### Planificación Sprint 1
-https://vimeo.com/721178388/5f2674315b
+[Video](https://vimeo.com/721178388/5f2674315b)
+### Daily del 16/06/2022
+https://vimeo.com/721195961/68909b4bb6
+[Video](https://vimeo.com/721178388/5f2674315b)
