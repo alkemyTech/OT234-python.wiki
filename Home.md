@@ -6,3 +6,6 @@ Aqui pondremos el cronograma y demás contenidos que vayamos generando en la ace
 
 ### Primer reunion de presentación del 14/06/2022
 [video](https://vimeo.com/720753681/13bee0f9e6)
+
+### Planificación Sprint 1
+https://vimeo.com/721178388/5f2674315b
