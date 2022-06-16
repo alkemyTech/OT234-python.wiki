@@ -1,5 +1,3 @@
-# Convenciones
-
 ## Índice
 
 1. [Estructura de Archivos](#id1)
