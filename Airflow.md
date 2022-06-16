@@ -6,3 +6,5 @@ https://www.astronomer.io/guides/airflow-sql-tutorial/
 [https://youtu.be/yejn5WBwxI0](https://youtu.be/yejn5WBwxI0)
 
 [https://youtu.be/HGTA10akCW8](https://youtu.be/HGTA10akCW8)
+
+[https://youtu.be/sC9-4VCEP2A](https://youtu.be/sC9-4VCEP2A)
