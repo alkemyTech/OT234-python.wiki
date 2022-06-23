@@ -82,6 +82,6 @@ Los nombres de los archivo quedarían conformados de la siguiente manera:
 ### Archivos .csv<a name="id6">
 
 El dataset resultante del procesamiento de Pandasdata deberá ser guardado en formato .csv en la carpeta /dataset, previo a ser subido a S3. 
-El formato del archivo debe seguir la convención establecida para los archivos .sql, antecediendo el prefijo dataset_ e incluyendo el issue correspondiente a la operación. La estructura quedará con el siguiente formato:
+El formato del archivo debe seguir la convención establecida para los archivos .sql, antecediendo con el prefijo 'dataset_' e incluyendo el issue correspondiente a la operación. La estructura quedará con el siguiente formato:
 
-##### **dataset_UNIV_Fecha-Inicio_Fecha-Fin_ISSUE.csv**
+'dataset_UNIV_Fecha-Inicio_Fecha-Fin_ISSUE.csv'
