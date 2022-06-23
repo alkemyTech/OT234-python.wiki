@@ -6,6 +6,7 @@
     1. [Archivos SQL](#id3)
     1. [Codificación de Universidades](#id5)
         1. [Ejemplo](#id4)
+    1. [Archivos CSV](#id6)
 
 
 ## Estructura de Archivos<a name="id1">
