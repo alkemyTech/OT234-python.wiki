@@ -21,6 +21,9 @@ OT234-PYTHON/
 ├── include/
 │   ├── query1.sql
 │   └── query1.sql
+├── dataset/
+│   ├── dataset1.csv
+│   └── dataset.csv
 ├── Dockerfile
 ├── packages.txt
 └── requirements.txt
@@ -74,3 +77,10 @@ Los nombres de los archivo quedarían conformados de la siguiente manera:
 `UFlo_2020-09-01_2021-02-01_OT234-12.sql`
 
 `UNVM_2020-09-01_2021-02-01_OT234-12.sql`
+
+### Archivos .csv<a name="id6">
+
+El dataset resultante del procesamiento de Pandasdata deberá ser guardado en formato .csv en la carpeta /dataset, previo a ser subido a S3. 
+El formato del archivo debe seguir la convención establecida para los archivos .sql, antecediendo el prefijo dataset_ e incluyendo el issue correspondiente a la operación. La estructura quedará con el siguiente formato:
+
+##### **dataset_UNIV_Fecha-Inicio_Fecha-Fin_ISSUE.csv**
