@@ -24,7 +24,7 @@ OT234-PYTHON/
 │   └── query1.sql
 ├── dataset/
 │   ├── dataset1.csv
-│   └── dataset.csv
+│   └── dataset2.csv
 ├── Dockerfile
 ├── packages.txt
 └── requirements.txt
