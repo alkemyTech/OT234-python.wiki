@@ -12,3 +12,6 @@ Aqui pondremos el cronograma y demás contenidos que vayamos generando en la ace
 ### Daily del 16/06/2022
 https://vimeo.com/721195961/68909b4bb6
 [Video](https://vimeo.com/721178388/5f2674315b)
+
+### Reunion del 24/06/2022
+https://vimeo.com/724089187/841d35925d
