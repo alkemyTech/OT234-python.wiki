@@ -14,7 +14,7 @@
 Se utilizará la estructura de archivos recomendada por el sitio [ASTRONOMER](https://www.astronomer.io/guides/airflow-sql-tutorial), siendo la estructura como se muestra a continuación:
 
 ```
-OT234-PYTHON/
+OT234-PYTHON/airflow/
 ├── dags/
 │   ├── example-dag1.py
 │   └── example-dag2.py
@@ -23,9 +23,11 @@ OT234-PYTHON/
 │   ├── query1.sql
 │   └── query1.sql
 ├── dataset/
-│   ├── dataset1.csv
-│   └── dataset2.csv
-├── Dockerfile
+│   ├── processed1.csv
+│   └── processed1.csv
+├── files/
+│   ├── unprocessed1.csv
+│   ├── unprocessed2.csv
 ├── packages.txt
 └── requirements.txt
 ```
@@ -80,7 +82,8 @@ Los nombres de los archivo quedarían conformados de la siguiente manera:
 `UNVM_2020-09-01_2021-02-01_OT234-12.sql`
 
 ### Archivos .csv<a name="id6">
+Los datos de la consulta de las bases de datos deberán ser guardados en forma local en formato .csv en la carpeta `/OT234-PYTHON/airflow/files/` para su posterior procesado por Pandas. Los nombres de archivos serán similares a los especificados en la consulta sql.
 
-El dataset resultante del procesamiento de Pandasdata deberá ser guardado en formato .csv en la carpeta `/OT234-PYTHON/dataset/` , previo a ser subido a S3. El formato del archivo debe seguir la convención establecida para los archivos .sql, antecediendo con el prefijo 'dataset_' e incluyendo el issue correspondiente a la operación. La estructura quedará con el siguiente formato:
+El dataset resultante del procesamiento de Pandas deberá ser guardado en formato .csv en la carpeta `/OT234-PYTHON/airflow/dataset/` , previo a ser subido a S3. El formato del archivo debe seguir la convención establecida para los archivos .sql, antecediendo con el prefijo 'dataset_' e incluyendo el issue correspondiente a la operación. La estructura quedará con el siguiente formato:
 
 `dataset_UNIV_Fecha-Inicio_Fecha-Fin_ISSUE.csv`
