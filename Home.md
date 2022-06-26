@@ -13,5 +13,11 @@ Aqui pondremos el cronograma y demás contenidos que vayamos generando en la ace
 https://vimeo.com/721195961/68909b4bb6
 [Video](https://vimeo.com/721178388/5f2674315b)
 
+##### Reunion del 21/06/2022
+https://vimeo.com/724089808/dae9f8cbb6
+##### Reunion del 22/06/2022
+https://vimeo.com/724089650/8e75435350
+##### Reunion del 23/06/2022 
+https://vimeo.com/724089278/172cd32965
 ### Reunion del 24/06/2022
 https://vimeo.com/724089187/841d35925d
