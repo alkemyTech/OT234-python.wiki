@@ -12,3 +12,9 @@ https://www.astronomer.io/guides/airflow-sql-tutorial/
 [https://youtu.be/HGTA10akCW8](https://youtu.be/HGTA10akCW8)
 
 [https://youtu.be/sC9-4VCEP2A](https://youtu.be/sC9-4VCEP2A)
+
+## Dynamically Generating DAGs in Airflow
+https://www.astronomer.io/guides/dynamically-generating-dags/
+
+### Airflow Dynamic DAGs: The powerful way with Jinja and YAML
+https://youtu.be/HuMgMTHrkn4
