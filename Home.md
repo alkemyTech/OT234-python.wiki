@@ -25,3 +25,5 @@ https://vimeo.com/724089187/841d35925d
 https://vimeo.com/725806751/3998ea8302
 ### Reunion del 17/06/2022
 https://vimeo.com/727524418/60c5a39aa9
+### Reunion del 18/07/2022
+https://vimeo.com/731144083/7017f9fb5e
